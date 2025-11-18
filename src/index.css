@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Brush Script MT";
+}
+
+h2 {
+  font-size: 30px;
+  margin: 15px 15px;
+  color: gray;
+}
+
+p {
+  margin: 0;
+  font-size: 40px;
+}
+
+.main {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+
+  /* Background image */
+  background-image: url("/images/bg.png"); /* <-- put your image name/path */
+  background-size: cover; /* Makes image cover screen */
+  background-position: center; /* Keeps center focused */
+  background-repeat: no-repeat; /* No repeating tiles */
+
+  /* Optional: dark overlay for readability */
+  position: relative;
+}
+
+.main::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.main > * {
+  position: relative; /* Makes children appear above overlay */
+}
+
+#quote-box {
+  width: 600px;
+  padding: 50px;
+  border-radius: 20px;
+  background-color: #ffffff;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+}
+
+#tweet-quote {
+  background-color: teal;
+  border-color: white;
+  display: inline-blick;
+  border-radius: 10px;
+  padding: 10px 40px;
+  cursor: pointer;
+  font-family: Verdana, sans-serif;
+  font-size: 20px;
+  color: #ffffff;
+}
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  background: #000000da;
+  color: #dacaca;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: #f1f1f1;
+}
+
+#tweet-quote {
+  margin-left: 15px;
+  background-color: #26a7de;
+  border-radius: 10px;
+  padding: 10px 50px;
+  font-family: Verdana, sans-serif;
+  text-decoration: none;
+}
